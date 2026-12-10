@@ -27,6 +27,14 @@ Get `Allo-1.2.4.zip` from the [latest release](https://github.com/joshpuckett/al
 
 The static and variable fonts are separate families, **Allo** and **Allo Variable**, so both can be installed.
 
+Or if you are on Arch-Linux, you can install Allo with your AUR-manger of choice. E.g. with
+```
+paru -S otf-allo
+paru -S woff2-allo
+paru -S ttf-allo
+```
+depending on which font format you like.
+
 ## Web
 
 From npm:
